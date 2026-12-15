@@ -11,6 +11,10 @@ Here you will find material specific to [Guillaume Dalle](https://gdalle.github.
 - Week 4: [Spanning trees and complexity theory](notes/W04.pdf)
 - Week 5: [Heuristics and linear programming](notes/W05.pdf)
 - Week 6: [Integer programming](notes/W06.pdf)
+- Week 7: Matching problems + midterm exam
+- Week 8: [Packing problems](notes/W08.pdf)
+
+The description and instances for the [course project](https://educnet.enpc.fr/course/section.php?id=22360) are available on Educnet.
 
 ## Additional resources
 
